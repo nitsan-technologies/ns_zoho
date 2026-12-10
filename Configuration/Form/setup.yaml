@@ -26,12 +26,12 @@ TYPO3:
                         label: 'Leads'
                   900:
                     selectOptions:
-                      1560425499:
+                      1796898976:
                         value: 'ZohoFinisher'
                         label: 'Zoho CRM Finisher'
                 propertyCollections:
                   finishers:
-                    1560425499:
+                    1796898976:
                       identifier: 'ZohoFinisher'
                       editors:
                         100:
